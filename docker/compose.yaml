@@ -1,0 +1,49 @@
+name: cloudbox
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: cloudbox-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: cloudbox
+      POSTGRES_USER: cloudbox
+      POSTGRES_PASSWORD: cloudbox123
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+
+    networks:
+      - cloudbox-network
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: cloudbox-pgadmin
+    restart: unless-stopped
+
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@cloudbox.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+
+    ports:
+      - "5050:80"
+
+    depends_on:
+      - postgres
+
+    volumes:
+      - pgadmin-data:/var/lib/pgadmin
+
+    networks:
+      - cloudbox-network
+
+volumes:
+  postgres-data:
+  pgadmin-data:
+
+networks:
+  cloudbox-network:

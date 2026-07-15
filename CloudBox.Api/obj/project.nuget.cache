@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "9STIG6kRyCc=",
+  "success": true,
+  "projectFilePath": "/Users/suthethnin/MyProject/CloudBox/CloudBox.Api/CloudBox.Api.csproj",
+  "expectedPackageFiles": [
+    "/Users/suthethnin/.nuget/packages/microsoft.aspnetcore.openapi/10.0.9/microsoft.aspnetcore.openapi.10.0.9.nupkg.sha512",
+    "/Users/suthethnin/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "/Users/suthethnin/MyProject/CloudBox/CloudBox.Api/CloudBox.Api.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/suthethnin/MyProject/CloudBox/CloudBox.Api/CloudBox.Api.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
